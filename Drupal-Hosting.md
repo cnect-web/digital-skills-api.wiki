@@ -66,12 +66,12 @@ Depending on the selected hosting solution different constrains and technologies
     * LDAP
 
 ### Hosting diagram in EC Data Center
-{{Add image }}
+![Data Center](https://github.com/cnect-web/digital-skills-api/blob/master/assets/drupal-hosting-stack-dc.png)
 
 For an infrastructure hosted in EC Data Center the number of Web Nodes and Db Nodes are fixed and agreed in order to provide a High Available Infrastructure and best performance, with minimal number of 2 web nodes and 3 DB nodes in order to ensure proper HA.
 
 ### Hosting diagram in AWS
-{{ Add image }}
+![AWS](https://github.com/cnect-web/digital-skills-api/blob/master/assets/drupal-hosting-stack-aws.png)
 
 For an infrastructure hosted in a Public Cloud Provider ( AWS ) the Web Layer can scale dynamically, if the Drupal application is configured as stateless. DB Layer , DB Cache Layer and Network File Storage will use Cloud Native services which are provided by AWS as well.
 
