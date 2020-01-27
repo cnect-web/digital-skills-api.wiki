@@ -42,12 +42,12 @@ DIGIT D1 provides the full technological stack necessary for running a High-Avai
 
 The stack is comprised of:
 
-# Web Caching and Load Balancing Layer - Varnish ( Mandatory )
-# Web Layer - PHP enabled web server running on Apache/NGNIX and PHP-FPM ( Mandatory )
-# DB Caching Layer - REDIS ( Optional )
-# Database Layer - Multinode Mysql Cluster running on PerconaDB Cluster ( Mandatory )
-# Web Search Layer - SOLR ( Optional )
-# Network File Storage ( Mandatory )
+1. Web Caching and Load Balancing Layer - Varnish ( Mandatory )
+2. Web Layer - PHP enabled web server running on Apache/NGNIX and PHP-FPM ( Mandatory )
+3. DB Caching Layer - REDIS ( Optional )
+4. Database Layer - Multinode Mysql Cluster running on PerconaDB Cluster ( Mandatory )
+5. Web Search Layer - SOLR ( Optional )
+6. Network File Storage ( Mandatory )
 
 The hosting solution can be provided by the EC Data Center or by a Public Cloud Provider (AWS).
 
