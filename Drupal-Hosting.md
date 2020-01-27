@@ -30,11 +30,11 @@ For a new Drupal hosting service request, please feel free to contact us, at DIG
 
 We will endeavor to provide the complete Drupal hosting solution between 1 and 3 months from receipt of request. In the process, we will:
 
-# Assign a Service Manager to assist you with on-boarding.
-# Schedule workshops to help you get up to speed.
-# Provide guidance to ensure Toolkit alignment.
-# Support you with code changes, if needed.
-# Activate the actual IS environments.
+1. Assign a Service Manager to assist you with on-boarding.
+2. Schedule workshops to help you get up to speed.
+3. Provide guidance to ensure Toolkit alignment.
+4. Support you with code changes, if needed.
+5. Activate the actual IS environments.
 
 ## Technology
 
