@@ -103,6 +103,6 @@ DIGIT D1 provides a CI/CD pipeline for the automatic testing of code and deploym
 
 In order to benefit of the CI/CD as part of the standard service for Drupal Hosting, the following aspects must be considered:
 
-# As a prerequisite, the code must be aligned with a set of tools called Toolkit ( CI/CD Workflow#Integration with toolkit).
-# Alignment of code with Toolkit is part of the on-boarding process, managed by a dedicated DIGIT.D1 team.
-# Security updates for both Drupal core and contributed modules are managed through the Drupal Vulnerability Management process by the dedicated Task Force. As part of this process each vulnerability is evaluated and based on the risk/impact combination the developers will receive clear indications on expected delivery of fixes. Delays in this delivery as well as fixes for highly risk/impact vulnerabilities are applied directly by DIGIT.D1. Drupal Vulnerability Management
+1. As a prerequisite, the code must be aligned with a set of tools called Toolkit ( CI/CD Workflow#Integration with toolkit).
+2. Alignment of code with Toolkit is part of the on-boarding process, managed by a dedicated DIGIT.D1 team.
+3. Security updates for both Drupal core and contributed modules are managed through the Drupal Vulnerability Management process by the dedicated Task Force. As part of this process each vulnerability is evaluated and based on the risk/impact combination the developers will receive clear indications on expected delivery of fixes. Delays in this delivery as well as fixes for highly risk/impact vulnerabilities are applied directly by DIGIT.D1. Drupal Vulnerability Management
