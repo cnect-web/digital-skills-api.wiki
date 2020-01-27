@@ -26,7 +26,7 @@ This service is available for all European Commission DGs and Agencies, as well 
 
 ## Contact
 
-For a new Drupal hosting service request, please feel free to contact us, at DIGIT-DRUPAL-SERVICE@ec.europa.eu 
+For a new Drupal hosting service request, please feel free to contact us. 
 
 We will endeavor to provide the complete Drupal hosting solution between 1 and 3 months from receipt of request. In the process, we will:
 
